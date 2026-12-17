@@ -1,5 +1,12 @@
 export const experience = [
   {
+    company: "Government exam preparation",
+    role: "Career break",
+    period: "Jul 2024 – Aug 2026",
+    location: "Raipur, India",
+    points: ["Prepared for government exams."],
+  },
+  {
     company: "Bbag.in",
     role: "E-Commerce Associate",
     period: "Dec 2023 – Jul 2024",

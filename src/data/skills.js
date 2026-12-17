@@ -5,18 +5,30 @@ export const skillGroups = [
   },
   {
     category: "Front-end",
-    items: ["React", "HTML", "CSS", "Tailwind CSS", "Bootstrap"],
+    items: ["React", "HTML", "CSS", "Tailwind CSS", "Bootstrap", "Axios"],
   },
   {
-    category: "Back-end & Database",
-    items: ["Node.js", "Express", "MongoDB", "Mongoose", "Mysql"],
+    category: "Back-end",
+    items: [
+      "Node.js",
+      "Express",
+      "REST APIs",
+      "JWT Authentication",
+      "Authorization",
+      "Rate Limiting",
+      "Webhooks",
+    ],
   },
   {
-    category: "Concepts",
-    items: ["REST API Design", "JWT Authentication", "Middleware Architecture"],
+    category: "Database",
+    items: ["MongoDB", "Mongoose", "MySQL"],
   },
   {
     category: "Tools & Deployment",
-    items: ["Git", "GitHub", "Postman", "Vite", "Vercel", "Render", "Netlify"],
+    items: ["Git", "GitHub", "Postman", "Vercel", "Render"],
+  },
+  {
+    category: "Core",
+    items: ["Data Structures & Algorithms", "OOP"],
   },
 ];
