@@ -4,7 +4,7 @@ export const site = {
   location: "Raipur, Chhattisgarh, India",
   role: "Full-stack MERN developer",
   positioning:
-    "Entry-level Full-Stack Developer skilled in React, Node.js, Express and MongoDB, with two deployed MERN projects and 8 months of Shopify e-commerce experience",
+    "Full-stack developer (React, Node.js, Express, MongoDB) with live apps including Razorpay integration, JWT auth and rate limiting. Former e-commerce associate (Shopify), seeking an entry-level full-stack, frontend or backend role",
   availability: "Open to entry-level roles",
   email: "rashidmubasshir@gmail.com",
   responseTime: "I read every email and reply within a day.",
